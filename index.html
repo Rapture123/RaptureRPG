@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nazarick RPG – Supreme Being</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Nazarick RPG – Supreme Being</h1>
+
+<!-- SIGN UP -->
+<div id="signupBox" class="box">
+<h2>Sign Up</h2>
+<input id="signupUsername" placeholder="Username"><br><br>
+<input id="signupPassword" type="password" placeholder="Password"><br><br>
+<button onclick="signUp()">Sign Up</button>
+<p>Already have an account? <span style="color:gold;cursor:pointer;" onclick="showLogin()">Login</span></p>
+</div>
+
+<!-- LOGIN -->
+<div id="loginBox" class="box hidden">
+<h2>Login</h2>
+<input id="loginUsername" placeholder="Username"><br><br>
+<input id="loginPassword" type="password" placeholder="Password"><br><br>
+<button onclick="login()">Login</button>
+<p>Don't have an account? <span style="color:gold;cursor:pointer;" onclick="showSignUp()">Sign Up</span></p>
+</div>
+
+<!-- CLASS SELECTION -->
+<div id="classBox" class="box hidden">
+<h2>Choose Class</h2>
+<div id="classButtons"></div>
+</div>
+
+<!-- GAME UI -->
+<div id="gameBox" class="box hidden">
+<h2 id="playerInfo"></h2>
+<p id="playerLevel"></p>
+<p id="floorInfo"></p>
+
+<h3>Your HP</h3>
+<div class="hpbar"><div id="playerHP"></div></div>
+
+<h3>Enemy HP</h3>
+<div class="hpbar"><div id="enemyHP"></div></div>
+
+<button onclick="explore()">Explore Monster</button>
+<button onclick="spawnBoss()">Spawn Boss</button>
+<button onclick="attackEnemy()">Attack</button>
+<button onclick="rest()">Rest</button>
+<button onclick="enterPvP()">1v1 Challenge</button>
+<button onclick="logout()">Logout</button>
+
+<h3>Skills</h3>
+<div id="skills"></div>
+
+<h3>Inventory</h3>
+<div id="inventory"></div>
+
+<h3>Battle Log</h3>
+<div id="battleLog" style="height:150px;overflow:auto;background:#111;padding:5px;border-radius:5px"></div>
+
+<h3>Guilds</h3>
+<div id="guildInfo"></div>
+<input id="guildName" placeholder="Guild name">
+<button onclick="createGuild()">Create Guild</button>
+<button onclick="joinGuild()">Join Guild</button>
+<button onclick="attackGuild()">Attack Enemy Guild</button>
+
+<h3>Leaderboards</h3>
+<div id="playerLeaderboard"></div>
+<div id="guildLeaderboard"></div>
+
+<h3>Admin Panel</h3>
+<button onclick="addGoldXP()">Add Infinite Gold & XP</button>
+<button onclick="healPlayer()">Heal Player</button>
+<button onclick="saveGame()">💾 Save</button>
+<button onclick="loadGame()">📂 Load</button>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
